@@ -14,8 +14,6 @@ api
 │  └─ prepare-commit-msg
 ├─ dist
 ├─ libs
-├─ .gitignore
-├─ README.md
 ├─ images
 │  └─ tree-icon.jpg
 ├─ node_modules
@@ -63,7 +61,18 @@ api
 │  ├─ type
 │  │  └─ index.ts
 │  └─ utils.ts
-├─ tsconfig.json
+├─ .commitlintrc.json
+├─ .env
+├─ .evn.example
+├─ .eslintrc.js
+├─ .prettierrc
+├─ .gitignore
+├─ crowndin.yml
+├─ nest-cli.json
+├─ README.md
 ├─ package.json
+├─ tsconfig.json
+├─ tsconfig.build.json
+├─ tsconfig.doc.json
 └─ yarn.lock 
 ```
