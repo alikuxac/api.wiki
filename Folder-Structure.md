@@ -1,5 +1,6 @@
 ```txt
-project-tree
+api
+├─ .git
 ├─ .github
 │  ├─ workflows
 │  │  └─ codeql.yml
@@ -11,7 +12,8 @@ project-tree
 │  ├─ commit-msg
 │  ├─ pre-commit
 │  └─ prepare-commit-msg
-├─ .git
+├─ dist
+├─ libs
 ├─ .gitignore
 ├─ README.md
 ├─ images
@@ -35,6 +37,15 @@ project-tree
 │     ├─ index.js
 │     └─ index.js.map
 ├─ src
+│  ├─ app
+│  │  ├─ constants
+│  │  │  ├─ app.constant.ts
+│  │  │  └─ app.enum.constant.ts
+│  │  ├─ controller
+│  │  │  └─ app.controller.ts
+│  │  ├─ service
+│  │  │  └─ app.service.ts
+│  │  └─ app.module.ts
 │  ├─ config.ts
 │  ├─ extension.ts
 │  ├─ ignore
