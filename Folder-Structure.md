@@ -4,6 +4,13 @@ project-tree
 │  ├─ workflows
 │  │  └─ codeql.yml
 │  └─ renovate.json
+├─ .husky
+│  ├─ _
+│  │  ├─.gitignore
+│  │  └─ husky.sh
+│  ├─ commit-msg
+│  ├─ pre-commit
+│  └─ prepare-commit-msg
 ├─ .git
 ├─ .gitignore
 ├─ README.md
