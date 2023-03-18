@@ -1,26 +1,51 @@
 ```txt
-.
-└── module1
-    ├── abstracts
-    ├── constants // constant like enum, static value, status code, etc
-    ├── controllers // business logic for rest api
-    ├── decorators // warper decorator, custom decorator, etc
-    ├── dtos // request validation
-    ├── docs // swagger / OpenAPI 3
-    ├── errors // custom error
-    ├── filters // custom filter 
-    ├── guards // validate related with database
-    ├── indicators // custom health check indicator
-    ├── interceptors // custom interceptors
-    ├── interfaces
-    ├── middleware
-    ├── pipes
-    ├── repository
-        ├── entities // database entities
-        ├── repositories // database repositories
-        └── module1.repository.module.ts
-    ├── serializations // response serialization
-    ├── services
-    ├── tasks // task for cron job
-    └── module1.module.ts
+project-tree
+├─ .github
+│  ├─ workflows
+│  │  └─ codeql.yml
+│  └─ renovate.json
+├─ .git
+├─ .gitignore
+├─ README.md
+├─ images
+│  └─ tree-icon.jpg
+├─ node_modules
+├─ out
+│  ├─ extension.js
+│  ├─ extension.js.map
+│  ├─ index.js
+│  ├─ index.js.map
+│  ├─ operate.js
+│  ├─ operate.js.map
+│  ├─ test
+│  │  ├─ extension.test.js
+│  │  ├─ extension.test.js.map
+│  │  ├─ index.js
+│  │  └─ index.js.map
+│  ├─ traverse.js
+│  ├─ traverse.js.map
+│  └─ type
+│     ├─ index.js
+│     └─ index.js.map
+├─ src
+│  ├─ config.ts
+│  ├─ extension.ts
+│  ├─ ignore
+│  │  └─ index.ts
+│  ├─ ignore.ts
+│  ├─ index.ts
+│  ├─ test
+│  │  ├─ extension.test.ts
+│  │  └─ index.ts
+│  ├─ theme
+│  │  ├─ index.ts
+│  │  ├─ normal.ts
+│  │  └─ perfect.ts
+│  ├─ traverse.ts
+│  ├─ type
+│  │  └─ index.ts
+│  └─ utils.ts
+├─ tsconfig.json
+├─ package.json
+└─ yarn.lock 
 ```
